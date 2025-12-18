@@ -1,0 +1,8 @@
+How to Run
+1.  Clone this repository.
+2.  Install required libraries:
+    ```bash
+    pip install -r requirements.txt
+    ```
+3.  Open `predictive_maintenance.ipynb` in Jupyter Notebook or VS Code.
+4.  Run all cells to see the Data Cleaning, EDA, and Prediction logic in action.
